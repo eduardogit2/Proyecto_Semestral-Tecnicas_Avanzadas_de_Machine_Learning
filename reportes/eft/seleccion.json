@@ -1,0 +1,55 @@
+{
+  "modelo": "CNN ajuste filtros",
+  "configuraciones": [
+    "MLP base",
+    "MLP regularizada",
+    "CNN base",
+    "CNN ajuste filtros"
+  ],
+  "semilla": 29,
+  "criterio": "menor CE de validacion, mayor F1 en empate",
+  "clases": [
+    "Abyssinian",
+    "Bengal",
+    "Birman",
+    "Bombay",
+    "British_Shorthair",
+    "Egyptian_Mau",
+    "Maine_Coon",
+    "Persian",
+    "Ragdoll",
+    "Russian_Blue",
+    "Siamese",
+    "Sphynx"
+  ],
+  "img_size": [
+    64,
+    64
+  ],
+  "hiperparametros": {
+    "filtros": [
+      32,
+      64,
+      128
+    ],
+    "neuronas": 128,
+    "capas_mlp": [
+      128,
+      64
+    ],
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "patience": 5,
+    "dropout_conv": 0.25,
+    "dropout_dense": 0.5,
+    "l1": 1e-05,
+    "l2": 0.0001
+  },
+  "tecnicas": [
+    "EarlyStopping",
+    "Data Augmentation",
+    "Batch Normalization"
+  ],
+  "epocas_maximas": 30,
+  "tensorflow": "2.21.0"
+}
